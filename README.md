@@ -14,7 +14,7 @@ Crear un dataset único y limpio a partir de dos fuentes diferentes.
  - Calcular indicadores agregados (por ciudad–año).
  - Realizar análisis exploratorios y visuales.
  - Documentar todos los pasos en Jupyter Notebook, exportar un dataset final y listo para análisis.
- - 
+
 🛠️ Herramientas de la lección
 🗒️ Jupyter Notebook
 Python: pandas, numpy, seaborn, matplotlib
